@@ -64,7 +64,7 @@
     "eslint": "^10.17.0",
     "eslint-config-next": "16.5.3",
     "jsdom": "^31.2.0",
-    "knip": "^6.55.0",
+    "knip": "^6.57.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
